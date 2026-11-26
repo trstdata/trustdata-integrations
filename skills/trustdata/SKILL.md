@@ -55,7 +55,7 @@ The tool list marks each tool read-only, write or destructive. After a recommend
 **AI search visibility**
 - Visibility KPIs and keyword gaps: `get_geo_visibility`
 - Prompts tracked for probing: `list_brand_prompts`
-- Competitors tracked: `list_competitors`
+- Competitors tracked: `list_competitors`; their pages and the topic each wins: `list_competitor_pages`
 - Domains LLMs cite that do not link back: `list_citation_gaps`
 
 **SEO**
